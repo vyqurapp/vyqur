@@ -96,12 +96,14 @@ export default function RootLayout({
 
         <Footer />
 
+        {/* Iubenda - consenso cookie */}
         <Script
           id="iubenda-consent"
           src="https://embeds.iubenda.com/widgets/13da8803-b248-4419-90db-d497124a1687.js"
           strategy="beforeInteractive"
         />
 
+        {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-K1W6KP4YT7"
           strategy="afterInteractive"
@@ -120,6 +122,15 @@ export default function RootLayout({
             gtag('config', 'G-K1W6KP4YT7');
           `}
         </Script>
+
+        {/* Google AdSense */}
+        <Script
+          id="google-adsense"
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5410004225824171"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
