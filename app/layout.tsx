@@ -1,0 +1,100 @@
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import "./globals.css";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://vyqur.com"),
+
+  title: {
+    default: "Vyqur | Strumenti intelligenti per la vita quotidiana",
+    template: "%s | Vyqur",
+  },
+
+  description:
+    "Calcolatori, simulatori e strumenti pratici per auto, finanza, lavoro, casa, salute, viaggi e documenti.",
+
+  applicationName: "Vyqur",
+
+  keywords: [
+    "Vyqur",
+    "calcolatori online",
+    "simulatori online",
+    "strumenti online",
+    "calcolo stipendio",
+    "calcolo mutuo",
+    "calcolo finanziamento",
+    "calcolo carburante",
+    "strumenti finanza",
+    "strumenti lavoro",
+    "strumenti casa",
+  ],
+
+  authors: [{ name: "Vyqur" }],
+  creator: "Vyqur",
+  publisher: "Vyqur",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  openGraph: {
+    type: "website",
+    locale: "it_IT",
+    url: "/",
+    siteName: "Vyqur",
+    title: "Vyqur | Strumenti intelligenti per la vita quotidiana",
+    description:
+      "Calcolatori, simulatori e strumenti pratici per prendere decisioni migliori nella vita quotidiana.",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Vyqur | Strumenti intelligenti per la vita quotidiana",
+    description:
+      "Calcolatori, simulatori e strumenti pratici per prendere decisioni migliori nella vita quotidiana.",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="it">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
+        <Navbar />
+
+        {children}
+
+        <Footer />
+      </body>
+    </html>
+  );
+}
