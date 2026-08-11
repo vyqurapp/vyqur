@@ -424,6 +424,46 @@ const [municipalTaxRate, setMunicipalTaxRate] = useState("");
         </>
       )}
 
+      <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+        <p className="text-sm font-black uppercase tracking-[0.18em] text-blue-600">
+          Guida al calcolo dello stipendio netto
+        </p>
+
+        <h2 className="mt-3 text-3xl font-black tracking-tight text-slate-950">
+          Come calcolare lo stipendio netto dalla RAL
+        </h2>
+
+        <div className="mt-5 space-y-4 leading-8 text-slate-800">
+          <p>
+            Il <strong>calcolo dello stipendio netto</strong> parte dalla RAL,
+            cioè la Retribuzione Annua Lorda, e considera le principali voci che
+            riducono o modificano l'importo effettivamente percepito dal
+            lavoratore, come contributi, IRPEF, detrazioni e addizionali.
+          </p>
+
+          <p>
+            Con il simulatore Vyqur puoi passare dalla <strong>RAL al netto</strong>
+            e ottenere una stima sia dello stipendio netto annuale sia del
+            <strong> netto mensile</strong>, scegliendo 12, 13 o 14 mensilità.
+            Il risultato mostra anche contributi e imposte stimati per rendere
+            più chiaro il passaggio dal lordo al netto.
+          </p>
+
+          <h3 className="pt-2 text-xl font-black text-slate-950">
+            Perché il netto reale può essere diverso
+          </h3>
+
+          <p>
+            Due lavoratori con la stessa RAL possono ricevere importi netti
+            differenti. CCNL, addizionali regionali e comunali, detrazioni,
+            bonus, benefit, familiari a carico e altre voci della busta paga
+            possono modificare il risultato finale. Per questo il calcolo
+            fornito da Vyqur è una simulazione orientativa e non una busta paga
+            ufficiale.
+          </p>
+        </div>
+      </section>
+
       <div className="mt-8">
         <Alert
           title="Risultato indicativo"

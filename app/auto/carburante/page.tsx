@@ -243,6 +243,46 @@ export default function CarburantePage() {
         )}
 
         <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+          <p className="text-sm font-black uppercase tracking-[0.18em] text-blue-600">
+            Guida al costo del carburante
+          </p>
+
+          <h2 className="mt-3 text-3xl font-black tracking-tight text-slate-950">
+            Come calcolare il costo del carburante per un viaggio
+          </h2>
+
+          <div className="mt-5 space-y-4 leading-8 text-slate-800">
+            <p>
+              Per il <strong>calcolo del costo del carburante</strong> servono
+              principalmente la distanza da percorrere, il consumo medio
+              dell'auto e il prezzo del carburante al litro. Il simulatore Vyqur
+              usa questi dati per stimare quanti litri saranno necessari e
+              quanto spenderai per il viaggio.
+            </p>
+
+            <p>
+              Puoi calcolare anche un viaggio di <strong>andata e ritorno</strong>
+              e vedere il costo per chilometro, i litri consumati e il tempo di
+              guida stimato. In questo modo puoi confrontare più scenari prima
+              di partire e capire quanto incidono consumi e prezzo di benzina o
+              diesel sulla spesa complessiva.
+            </p>
+
+            <h3 className="pt-2 text-xl font-black text-slate-950">
+              Formula per stimare la spesa del viaggio
+            </h3>
+
+            <p>
+              Con un consumo espresso in litri ogni 100 km, i litri necessari
+              si ottengono moltiplicando i chilometri per il consumo medio e
+              dividendo il risultato per 100. Moltiplicando poi i litri stimati
+              per il prezzo al litro si ottiene il costo indicativo del
+              carburante.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
           <h2 className="text-xl font-black text-slate-950">
             💡 Consigli Vyqur
           </h2>

@@ -373,6 +373,52 @@ export default function BolloPage() {
         )}
 
         <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+          <p className="text-sm font-black uppercase tracking-[0.18em] text-blue-600">
+            Guida al calcolo del bollo auto
+          </p>
+
+          <h2 className="mt-3 text-3xl font-black tracking-tight text-slate-950">
+            Come calcolare il bollo auto
+          </h2>
+
+          <div className="mt-5 space-y-4 leading-8 text-slate-800">
+            <p>
+              Il <strong>calcolo del bollo auto</strong> dipende soprattutto
+              dalla potenza del veicolo espressa in kW, dalla classe ambientale
+              e dalle regole applicabili al veicolo e alla Regione di
+              riferimento. Con Vyqur puoi inserire questi dati e ottenere una
+              stima immediata dell'importo.
+            </p>
+
+            <p>
+              Se conosci soltanto i cavalli, puoi selezionare <strong>CV</strong>
+              e il simulatore convertirà automaticamente la potenza in kW.
+              Il risultato distingue inoltre il bollo base dall'eventuale
+              superbollo, quando applicabile.
+            </p>
+
+            <h3 className="pt-2 text-xl font-black text-slate-950">
+              Potenza, classe ambientale e superbollo
+            </h3>
+
+            <p>
+              La potenza indicata sulla carta di circolazione è uno dei dati
+              principali utilizzati nel calcolo. Anche la classe ambientale può
+              incidere sulla tariffa applicata. Per i veicoli con potenza
+              elevata può inoltre essere prevista un'addizionale erariale,
+              comunemente chiamata superbollo.
+            </p>
+
+            <p>
+              Il risultato di Vyqur è una <strong>stima del bollo auto</strong>
+              e non sostituisce l'importo ufficiale. Riduzioni, esenzioni e
+              regole territoriali possono variare: prima del pagamento verifica
+              sempre i dati presso il servizio ufficiale competente.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
           <h2 className="text-xl font-black text-slate-950">
             ℹ️ Dove trovi i dati
           </h2>

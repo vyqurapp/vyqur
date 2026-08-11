@@ -331,6 +331,44 @@ export default function TfrPage() {
         </>
       )}
 
+      <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+        <p className="text-sm font-black uppercase tracking-[0.18em] text-blue-600">
+          Guida al calcolo del TFR
+        </p>
+
+        <h2 className="mt-3 text-3xl font-black tracking-tight text-slate-950">
+          Come calcolare il TFR maturato
+        </h2>
+
+        <div className="mt-5 space-y-4 leading-8 text-slate-800">
+          <p>
+            Il <strong>calcolo del TFR</strong> permette di stimare il trattamento
+            di fine rapporto maturato durante il periodo di lavoro. Il simulatore
+            Vyqur parte dalla retribuzione annua utile e dall'anzianità indicata
+            per stimare la quota di TFR maturata nel tempo.
+          </p>
+
+          <p>
+            Se conosci già il <strong>TFR maturato</strong>, puoi inserirlo per
+            includere anche una stima della rivalutazione. Il risultato mostra
+            separatamente la quota teorica annua, quella maturata nel periodo,
+            il TFR precedente e la rivalutazione stimata.
+          </p>
+
+          <h3 className="pt-2 text-xl font-black text-slate-950">
+            Come funziona la rivalutazione del TFR
+          </h3>
+
+          <p>
+            Nel simulatore la quota già accantonata viene rivalutata in modo
+            teorico usando il tasso previsto dal modello di calcolo e il valore
+            dell'inflazione inserito. Il risultato è una stima lorda: la
+            tassazione effettiva del TFR segue regole specifiche e il valore
+            ufficiale può differire.
+          </p>
+        </div>
+      </section>
+
       <div className="mt-8">
         <Alert
           title="Risultato indicativo"

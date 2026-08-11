@@ -548,6 +548,53 @@ export default function MutuoPage() {
         </Alert>
       </div>
 
+      <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+        <p className="text-sm font-black uppercase tracking-[0.18em] text-blue-600">
+          Guida al calcolo del mutuo
+        </p>
+
+        <h2 className="mt-3 text-3xl font-black tracking-tight text-slate-950">
+          Come calcolare la rata del mutuo
+        </h2>
+
+        <div className="mt-5 space-y-4 leading-8 text-slate-800">
+          <p>
+            Il <strong>calcolo del mutuo</strong> permette di stimare la rata
+            mensile partendo dall'importo da finanziare, dal TAN e dalla durata.
+            Con il simulatore Vyqur puoi inserire il prezzo dell'immobile,
+            l'anticipo disponibile, il tasso annuale e gli anni del finanziamento
+            per ottenere una stima immediata della rata.
+          </p>
+
+          <p>
+            Oltre alla <strong>rata del mutuo</strong>, il risultato mostra
+            l'importo finanziato, gli interessi complessivi, il totale delle rate
+            e un esempio di piano di ammortamento. In questo modo puoi confrontare
+            durate diverse e capire quanto una rata più bassa possa aumentare il
+            costo totale degli interessi nel tempo.
+          </p>
+
+          <h3 className="pt-2 text-xl font-black text-slate-950">
+            TAN, durata e anticipo: cosa cambia nella simulazione
+          </h3>
+
+          <p>
+            Un TAN più alto aumenta normalmente sia la rata sia gli interessi
+            complessivi. Una durata più lunga tende invece a ridurre la rata
+            mensile, ma può far crescere il costo totale del mutuo. Un anticipo
+            maggiore riduce l'importo da finanziare e, di conseguenza, può
+            diminuire rata e interessi.
+          </p>
+
+          <p>
+            La simulazione è indicativa e non sostituisce il preventivo della
+            banca: il TAEG e il costo reale possono includere istruttoria,
+            perizia, assicurazioni, commissioni e altre spese non comprese
+            automaticamente nel calcolo.
+          </p>
+        </div>
+      </section>
+
       <div className="mt-8">
         <FAQ
           items={[
