@@ -97,6 +97,12 @@ export default function RootLayout({
         <Footer />
 
         <Script
+          id="iubenda-consent"
+          src="https://embeds.iubenda.com/widgets/13da8803-b248-4419-90db-d497124a1687.js"
+          strategy="beforeInteractive"
+        />
+
+        <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-K1W6KP4YT7"
           strategy="afterInteractive"
         />
@@ -104,7 +110,11 @@ export default function RootLayout({
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
+
+            function gtag() {
+              dataLayer.push(arguments);
+            }
+
             gtag('js', new Date());
 
             gtag('config', 'G-K1W6KP4YT7');
